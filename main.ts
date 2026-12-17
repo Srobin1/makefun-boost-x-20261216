@@ -1,4 +1,4 @@
-// Boost X manifest publisher for the daily make.fun round.
+// Daily Boost X manifest publisher for make.fun.
 import { copyFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
