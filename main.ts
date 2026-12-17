@@ -7,4 +7,4 @@ const toDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 mkdirSync(toDir, { recursive: true });
 copyFileSync(join(fromDir, "POSTS.json"), join(toDir, "POSTS.json"));
-console.log(`Manifest delivered into ${toDir}.`);
+console.log(`Quote manifest copied to ${toDir}.`);
